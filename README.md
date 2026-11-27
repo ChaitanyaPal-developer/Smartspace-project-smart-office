@@ -151,4 +151,3 @@ It combines relational database management, web application development and NoSQ
 
 ---
 
-*Developed as part of the DBMS Capstone Project.*
